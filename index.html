@@ -68,8 +68,9 @@ h1 .y{color:var(--yellow);display:inline-block;animation:glowy 3s ease-in-out in
 .card .ico{width:72px;height:72px;margin:0 0 14px;border-radius:50%;display:grid;place-items:center;font-size:2.2rem;background:#e8f3ec;border:1px solid #cfe3d6;transition:transform .5s}
 .card:hover .ico{transform:rotateY(360deg) scale(1.1)}
 .card h3{font-size:1.25rem;margin-bottom:2px}
-.card p{margin:0;color:var(--mute);font-size:.95rem;line-height:1.65;max-height:0;opacity:0;overflow:hidden;overflow-wrap:break-word;transition:max-height .45s,opacity .45s,margin .45s}
-.card.open p{max-height:360px;opacity:1;margin-top:10px}
+.card .detail{display:grid;grid-template-rows:0fr;opacity:0;margin-top:0;transition:grid-template-rows .45s,opacity .45s,margin-top .45s}
+.card.open .detail{grid-template-rows:1fr;opacity:1;margin-top:10px}
+.card .detail p{overflow:hidden;margin:0;color:var(--mute);font-size:.95rem;line-height:1.65;overflow-wrap:break-word}
 .card small{display:block;margin-top:14px;font-weight:800;font-size:.85rem;color:var(--green)}
 
 /* VIDEO */
@@ -146,8 +147,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
   .card{padding:24px 18px;border-radius:20px}
   .card .ico{width:72px;height:72px;font-size:2.2rem}
   .card h3{font-size:1.15rem}
-  .card p{font-size:.9rem;line-height:1.6}
-  .card.open p{max-height:420px}
+  .card .detail p{font-size:.9rem;line-height:1.6}
   .frame{padding:3px;border-radius:18px}
   .screen,.cover{border-radius:15px}
   .play{width:64px;height:64px}
@@ -192,17 +192,17 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
   <div class="grid">
     <button class="card rv" style="--c:#0a7a3e" aria-expanded="false">
       <div class="ico">🛡️</div><h3>SARLAFT/FPADM</h3>
-      <p>SEAPTO S.A. cuenta con un Sistema de Administración del Riesgo de Lavado de Activos, Financiación del Terrorismo y Financiación de la Proliferación de Armas de Destrucción Masiva (SARLAFT/FPADM).</p>
+      <div class="detail"><p>SEAPTO S.A. cuenta con un Sistema de Administración del Riesgo de Lavado de Activos, Financiación del Terrorismo y Financiación de la Proliferación de Armas de Destrucción Masiva (SARLAFT/FPADM).</p></div>
       <small>Toca para descubrir</small>
     </button>
     <button class="card rv" style="--c:#ffd600;transition-delay:.1s" aria-expanded="false">
       <div class="ico">🪙</div><h3>Activos virtuales</h3>
-      <p>Representaciones digitales de valor que pueden transferirse o intercambiarse por medios electrónicos. Pueden moverse rápido y con menor trazabilidad, lo que puede dificultar identificar el origen o destino.</p>
+      <div class="detail"><p>Representaciones digitales de valor que pueden transferirse o intercambiarse por medios electrónicos. Pueden moverse rápido y con menor trazabilidad, lo que puede dificultar identificar el origen o destino.</p></div>
       <small>Toca para descubrir</small>
     </button>
     <button class="card rv" style="--c:#0a7a3e;transition-delay:.2s" aria-expanded="false">
       <div class="ico">🔐</div><h3>Ciberseguridad</h3>
-      <p>Verifica antes de hacer clic, no compartas contraseñas ni códigos de acceso, utiliza claves seguras, evita conexiones desconocidas y reporta cualquier correo, enlace o actividad sospechosa.</p>
+      <div class="detail"><p>Verifica antes de hacer clic, no compartas contraseñas ni códigos de acceso, utiliza claves seguras, evita conexiones desconocidas y reporta cualquier correo, enlace o actividad sospechosa.</p></div>
       <small>Toca para descubrir</small>
     </button>
   </div>
