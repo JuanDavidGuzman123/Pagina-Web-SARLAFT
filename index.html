@@ -63,15 +63,15 @@ h1 .y{color:var(--yellow);display:inline-block;animation:glowy 3s ease-in-out in
 .sec h2{font-size:clamp(1.9rem,5vw,3rem)}
 .sec h2 em{font-style:normal;color:var(--green)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px;align-items:start}
-.card{background:#fff;border:1px solid #dbe6de;border-top:6px solid var(--c);border-radius:24px;padding:28px 22px;text-align:left;cursor:pointer;font:inherit;color:inherit;box-shadow:0 18px 40px -22px rgba(5,59,34,.5);transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+.card{background:#fff;border:1px solid #dbe6de;border-top:6px solid var(--c);border-radius:24px;padding:32px 24px;text-align:left;cursor:pointer;font:inherit;color:inherit;box-shadow:0 18px 40px -22px rgba(5,59,34,.5);transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
 .card:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 26px 50px -20px rgba(5,59,34,.6)}
-.card .ico{width:72px;height:72px;margin:0 0 14px;border-radius:50%;display:grid;place-items:center;font-size:2.2rem;background:#e8f3ec;border:1px solid #cfe3d6;transition:transform .5s}
+.card .ico{width:80px;height:80px;margin:0 0 14px;border-radius:50%;display:grid;place-items:center;font-size:2.4rem;background:#e8f3ec;border:1px solid #cfe3d6;transition:transform .5s}
 .card:hover .ico{transform:rotateY(360deg) scale(1.1)}
-.card h3{font-size:1.25rem;margin-bottom:2px}
+.card h3{font-size:1.3rem;margin-bottom:2px}
 .card .detail{display:grid;grid-template-rows:0fr;opacity:0;margin-top:0;transition:grid-template-rows .45s,opacity .45s,margin-top .45s}
-.card.open .detail{grid-template-rows:1fr;opacity:1;margin-top:10px}
+.card.open .detail{grid-template-rows:1fr;opacity:1;margin-top:5px}
 .card .detail p{overflow:hidden;margin:0;color:var(--mute);font-size:.95rem;line-height:1.65;overflow-wrap:break-word}
-.card small{display:block;margin-top:14px;font-weight:800;font-size:.85rem;color:var(--green)}
+.card small{display:block;margin-top:8px;font-weight:800;font-size:.85rem;color:var(--green)}
 
 /* VIDEO */
 .vid{position:relative;overflow:hidden;background:radial-gradient(700px 400px at 50% 0%,rgba(16,150,80,.5),transparent 70%),linear-gradient(180deg,var(--forest),var(--dark));color:#fff;text-align:center}
