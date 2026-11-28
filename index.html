@@ -33,7 +33,7 @@ h1,h2,h3{margin:0;line-height:1.08;font-weight:900;letter-spacing:-.02em}
 #logo{width:min(300px,62vw);filter:drop-shadow(0 8px 20px rgba(0,0,0,.35));animation:bob 4s ease-in-out infinite}
 @keyframes bob{50%{translate:0 -10px}}
 @keyframes spin{to{transform:rotate(360deg)}}
-h1{font-size:clamp(2.6rem,9vw,5.6rem);text-transform:uppercase;overflow-wrap:anywhere}
+h1{font-size:clamp(2.6rem,9vw,5.6rem);text-transform:uppercase;overflow-wrap:break-word;hyphens:auto}
 h1 .y{color:var(--yellow);display:inline-block;animation:glowy 3s ease-in-out infinite}
 @keyframes glowy{50%{text-shadow:0 0 30px rgba(255,214,0,.7)}}
 .sub{font-size:clamp(1.1rem,3vw,1.6rem);font-weight:700;color:#d4ecd9;margin:16px 0 26px}
@@ -68,8 +68,8 @@ h1 .y{color:var(--yellow);display:inline-block;animation:glowy 3s ease-in-out in
 .card .ico{width:72px;height:72px;margin:0 0 14px;border-radius:50%;display:grid;place-items:center;font-size:2.2rem;background:#e8f3ec;border:1px solid #cfe3d6;transition:transform .5s}
 .card:hover .ico{transform:rotateY(360deg) scale(1.1)}
 .card h3{font-size:1.25rem;margin-bottom:2px}
-.card p{margin:0;color:var(--mute);font-size:.95rem;line-height:1.65;max-height:0;opacity:0;overflow:hidden;transition:max-height .45s,opacity .45s,margin .45s}
-.card.open p{max-height:220px;opacity:1;margin-top:10px}
+.card p{margin:0;color:var(--mute);font-size:.95rem;line-height:1.65;max-height:0;opacity:0;overflow:hidden;overflow-wrap:break-word;transition:max-height .45s,opacity .45s,margin .45s}
+.card.open p{max-height:360px;opacity:1;margin-top:10px}
 .card small{display:block;margin-top:14px;font-weight:800;font-size:.85rem;color:var(--green)}
 
 /* VIDEO */
@@ -134,17 +134,20 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
 @media(max-width:480px){
   .wrap{padding:0 16px}
   .hero .wrap{padding:64px 16px 48px}
-  h1{font-size:clamp(2.2rem,11vw,3rem)}
+  h1{font-size:clamp(2rem,10vw,2.8rem);line-height:1.12}
   .sub{font-size:1rem}
-  .hero-panel{margin:16px auto 24px;padding:20px 18px;gap:10px}
-  .hero-panel p{font-size:.93rem}
-  .hero-panel .hero-q{font-size:.98rem}
+  .hero-panel{margin:16px auto 24px;padding:18px 16px;gap:10px}
+  .hero-panel p{font-size:.9rem;line-height:1.6}
+  .hero-panel .hero-q{font-size:.95rem;line-height:1.5}
+  .hero-panel .hero-note{font-size:.9rem}
   .kicker{font-size:.72rem;letter-spacing:.14em}
   .tag{font-size:.72rem;padding:7px 12px}
   .sec h2{font-size:1.75rem}
   .card{padding:24px 18px;border-radius:20px}
   .card .ico{width:72px;height:72px;font-size:2.2rem}
-  .card h3{font-size:1.2rem}
+  .card h3{font-size:1.15rem}
+  .card p{font-size:.9rem;line-height:1.6}
+  .card.open p{max-height:420px}
   .frame{padding:3px;border-radius:18px}
   .screen,.cover{border-radius:15px}
   .play{width:64px;height:64px}
