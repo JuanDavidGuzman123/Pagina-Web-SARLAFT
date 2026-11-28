@@ -24,7 +24,9 @@ h1,h2,h3{margin:0;line-height:1.08;font-weight:900;letter-spacing:-.02em}
   radial-gradient(700px 520px at 15% 30%,rgba(16,150,80,.55),transparent 70%),
   linear-gradient(160deg,var(--green),var(--forest) 55%,var(--dark))}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1.2px,transparent 1.5px);background-size:28px 28px}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:140px;background:linear-gradient(to bottom,transparent,var(--paper));pointer-events:none}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:90px;line-height:0;pointer-events:none;z-index:2}
+.wave svg{display:block;width:100%;height:100%}
+.wave.top{top:-1px;bottom:auto}
 .hero .wrap{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:50px;padding-bottom:70px}
 .logos{display:flex;align-items:center;justify-content:center;gap:34px;flex-wrap:wrap;margin-bottom:34px}
 .logos img{display:block;height:auto}
@@ -72,9 +74,6 @@ h1 .y{color:var(--yellow);display:inline-block;animation:glowy 3s ease-in-out in
 
 /* VIDEO */
 .vid{position:relative;overflow:hidden;background:radial-gradient(700px 400px at 50% 0%,rgba(16,150,80,.5),transparent 70%),linear-gradient(180deg,var(--forest),var(--dark));color:#fff;text-align:center}
-.vid::before,.vid::after{content:"";position:absolute;left:0;right:0;height:140px;pointer-events:none;z-index:0}
-.vid::before{top:-1px;background:linear-gradient(to bottom,var(--paper),transparent)}
-.vid::after{bottom:-1px;background:linear-gradient(to top,var(--paper),transparent)}
 .vid .sec{position:relative;z-index:1}
 .vid .sec h2{color:#fff}
 .frame{max-width:900px;margin:36px auto 0;padding:4px;border-radius:28px;background:conic-gradient(from var(--a,0deg),var(--yellow),var(--leaf),var(--yellow),#9be15d,var(--yellow));animation:rot 6s linear infinite;box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
@@ -100,8 +99,7 @@ video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
 .quiz .box{max-width:620px;margin:0 auto;text-align:center;background:linear-gradient(135deg,#fffdf0,#f1faf4);border:1px solid #dbe6de;border-top:6px solid var(--yellow);border-radius:28px;padding:34px 28px;box-shadow:0 24px 50px -24px rgba(5,59,34,.5)}
 .quiz h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:22px}
 
-footer{position:relative;background:var(--dark);color:#9fbfae;text-align:center;padding:56px 0 40px;font-size:.92rem}
-footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:120px;background:linear-gradient(to bottom,var(--paper),transparent);pointer-events:none}
+footer{position:relative;background:var(--dark);color:#9fbfae;text-align:center;padding:56px 0 40px;font-size:.92rem;overflow:hidden}
 footer .wrap{position:relative;z-index:1}
 footer .logos{gap:18px;margin-bottom:16px}
 footer img#flogo{width:110px}
@@ -182,6 +180,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
     </div>
     <a class="scroll" href="#temas">↓ Desliza para comenzar tu ruta</a>
   </div>
+  <div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="var(--paper)" d="M0,40 C180,80 360,90 540,70 C720,50 900,10 1080,20 C1260,30 1380,60 1440,70 L1440,90 L0,90 Z"></path></svg></div>
 </header>
 
 <section class="sec wrap" id="temas">
@@ -207,6 +206,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
 </section>
 
 <section class="vid" id="video">
+  <div class="wave top" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="var(--paper)" d="M0,20 C160,60 360,90 560,75 C760,60 920,20 1100,15 C1280,10 1380,30 1440,40 L1440,0 L0,0 Z"></path></svg></div>
   <div class="sec wrap">
     <span class="tag rv">Video de capacitación</span>
     <h2 class="rv">Míralo completo</h2>
@@ -224,6 +224,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
       <div class="step" id="s3"><b>3</b>Responde</div>
     </div>
   </div>
+  <div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="var(--paper)" d="M0,50 C240,90 480,80 720,55 C960,30 1200,20 1440,45 L1440,90 L0,90 Z"></path></svg></div>
 </section>
 
 <section class="sec wrap quiz" id="quiz">
@@ -234,6 +235,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
 </section>
 
 <footer>
+  <div class="wave top" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="var(--paper)" d="M0,30 C200,70 420,90 640,70 C860,50 1080,10 1260,20 C1360,25 1410,35 1440,45 L1440,0 L0,0 Z"></path></svg></div>
   <div class="wrap">
     <div class="logos"><img id="flogo" src="Logos_Reborde_GG__1_.webp" alt="GanaGana"></div>
     <b>CAPACITACIÓN ANUAL SARLAFT/FPADM</b> · SEAPTO S.A. · GanaGana
