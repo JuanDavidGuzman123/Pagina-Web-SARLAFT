@@ -82,7 +82,7 @@ h1 .y{color:var(--yellow);display:inline-block;animation:glowy 3s ease-in-out in
 @keyframes rot{to{--a:360deg}}
 .screen{position:relative;border-radius:25px;overflow:hidden;aspect-ratio:16/9;background:linear-gradient(135deg,var(--green),var(--dark))}
 video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
-.cover{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .5s,visibility .5s}
+.cover{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(2,41,26,.05),rgba(2,41,26,.45));transition:opacity .5s,visibility .5s}
 .cover.hide{opacity:0;visibility:hidden}
 .play{width:100px;height:100px;border-radius:50%;border:0;cursor:pointer;background:var(--yellow);display:grid;place-items:center;position:relative;transition:transform .25s}
 .play:hover{transform:scale(1.14)}
@@ -228,7 +228,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:8}
     <h2 class="rv">Míralo completo</h2>
     <div class="frame rv">
       <div class="screen">
-        <video id="v" controls playsinline preload="metadata"></video>
+        <video id="v" controls playsinline preload="metadata" poster="video-poster.jpg"></video>
         <div class="cover" id="cover">
           <button class="play" id="play" aria-label="Reproducir video"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></button>
         </div>
